@@ -14,6 +14,13 @@ getting tired in the later miles
 |---|---|---|
 | 2026-12-28 | 2:18:46 | Riegel formula, 3.1 mi hard run on 12/15 |
 
+I think this is a little too fast. The formula only knows my 5K time, and
+the longest run I've tracked so far is 3.64 miles, so it can't tell how I'll
+hold up over 13.1. It's also really sensitive to one number. The standard
+exponent is 1.06, but changing it to 1.15 moves the prediction to about 2:38,
+which is almost 20 minutes slower. I trust my gut guess more for now, and
+I'm hoping longer runs will show me which number actually fits me.
+
 **Actual time:** coming March 20, 2027
 
 ## The data
