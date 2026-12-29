@@ -8,7 +8,11 @@ race day.
 **My gut guess:** about 2:24:00 (11:00 per mile), which accounts for
 getting tired in the later miles
 
-**Current prediction:** coming soon
+**Current prediction:** 2:18:46 (as of December 28, 2026)
+
+| Date | Prediction | Based on |
+|---|---|---|
+| 2026-12-28 | 2:18:46 | Riegel formula, 3.1 mi hard run on 12/15 |
 
 **Actual time:** coming March 20, 2027
 
