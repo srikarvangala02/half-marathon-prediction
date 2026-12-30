@@ -38,6 +38,23 @@ I'm hoping longer runs will show me which number actually fits me.
 
 Effort is self-reported, so it's subjective. Blank means I didn't track it.
 
+### Syncing from Strava
+
+`sync_strava.py` adds new runs from Strava to `runs.csv` once a week. It
+fills in everything except effort and notes, which I add by hand.
+
+One-time setup:
+
+1. Create an app at https://www.strava.com/settings/api and set the
+   Authorization Callback Domain to `localhost`
+2. Make a `.env` file next to the script with the app's Client ID and Client
+   Secret (this file is gitignored):
+   ```
+   STRAVA_CLIENT_ID=12345
+   STRAVA_CLIENT_SECRET=abc123
+   ```
+3. Run `python sync_strava.py --auth` and follow the prompts
+
 ## Plan
 
 1. Start with a standard race-time formula as a baseline
